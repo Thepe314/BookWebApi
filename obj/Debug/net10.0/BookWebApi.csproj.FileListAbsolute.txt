@@ -160,3 +160,6 @@ C:\Users\thapa\OneDrive\Desktop\Projects .Net\BookApiDapper\BookWebApi\obj\Debug
 C:\Users\thapa\OneDrive\Desktop\Projects .Net\BookApiDapper\BookWebApi\obj\Debug\net10.0\BookWebApi.pdb
 C:\Users\thapa\OneDrive\Desktop\Projects .Net\BookApiDapper\BookWebApi\obj\Debug\net10.0\BookWebApi.genruntimeconfig.cache
 C:\Users\thapa\OneDrive\Desktop\Projects .Net\BookApiDapper\BookWebApi\obj\Debug\net10.0\ref\BookWebApi.dll
+C:\Users\thapa\OneDrive\Desktop\Projects .Net\BookApiDapper\BookWebApi\bin\Debug\net10.0\DotNetEnv.dll
+C:\Users\thapa\OneDrive\Desktop\Projects .Net\BookApiDapper\BookWebApi\bin\Debug\net10.0\Sprache.dll
+C:\Users\thapa\OneDrive\Desktop\Projects .Net\BookApiDapper\BookWebApi\obj\Debug\net10.0\BookWebApi.sourcelink.json

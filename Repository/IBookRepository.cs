@@ -11,8 +11,9 @@ namespace BookWebApi.Repository
     Task<bool> DeleteBook(int id);
     Task<IEnumerable<Book>> SearchBookByGenreAndAuthor(string? genre, string? author);
     Task BuyBook(int bookId, int quantity);
-    Task<int> SellBook(int bookId, int quantity);
-    Task<MonthlySalesDto?> GetMonthlySalesSummary(int year, int month);
+    
+    // Task<int> SellBook(int bookId, int quantity);
+    // Task<MonthlySalesDto?> GetMonthlySalesSummary(int year, int month);
 }
 }
 

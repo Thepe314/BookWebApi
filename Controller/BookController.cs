@@ -151,7 +151,7 @@ public class BooksController : ControllerBase
 
         return Ok(response);
     }
-     
+     //Buy the stock of a particular book
       [HttpPost("buy")]
         public async Task<IActionResult> BuyBook(BookBuyDto dto)
         {
@@ -159,28 +159,29 @@ public class BooksController : ControllerBase
             return Ok(new { Message = "Stock updated successfully." });
         }
 
-        [HttpPost("sell")]
-        public async Task<IActionResult> SellBook(BookSellDto dto)
-        {
-            try
-            {
-                var saleId = await _repository.SellBook(dto.BookId, dto.Quantity);
-                return Ok(new { SaleId = saleId });
-            }
-            catch (InvalidOperationException ex)
-            {
-                return BadRequest(new { Error = ex.Message });
-            }
-        }
-        // Monthly Sales Summary
-        [HttpGet("sales-summary")]
-        public async Task<IActionResult> GetMonthlySummary(int year, int month)
-        {
-            var summary = await _repository.GetMonthlySalesSummary(year, month);
+        // //Sell book
+        // [HttpPost("sell")]
+        // public async Task<IActionResult> SellBook(BookSellDto dto)
+        // {
+        //     try
+        //     {
+        //         var saleId = await _repository.SellBook(dto.BookId, dto.Quantity);
+        //         return Ok(new { SaleId = saleId });
+        //     }
+        //     catch (InvalidOperationException ex)
+        //     {
+        //         return BadRequest(new { Error = ex.Message });
+        //     }
+        // }
+        // // Monthly Sales Summary
+        // [HttpGet("sales-summary")]
+        // public async Task<IActionResult> GetMonthlySummary(int year, int month)
+        // {
+        //     var summary = await _repository.GetMonthlySalesSummary(year, month);
 
-            if (summary == null)
-                return NotFound();
+        //     if (summary == null)
+        //         return NotFound();
 
-            return Ok(summary);
-        }
+        //     return Ok(summary);
+        // }
 }
